@@ -161,10 +161,10 @@ nav .btn{min-height:42px;padding:0 20px;font-size:14px}
 .cities span{background:#fff;color:var(--ink);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700}
 .roles{background:#f6f6f4;border-radius:4px;padding:clamp(26px,3vw,38px);display:flex;flex-direction:column;gap:20px}
 .roles h3{font-size:24px}
-.rg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.rg h4{font-size:15px;margin-bottom:8px}
-.rg ul{list-style:none;margin:0;padding:0}
-.rg li{padding:5px 0;font-size:15px;color:var(--mute)}
+.open{background:#fff;border-radius:4px;padding:22px 24px;display:grid;gap:4px;text-decoration:none}
+.open b{font-size:20px}.open span{color:var(--mute);font-size:15px}.open em{font-style:normal;font-weight:700;font-size:15px;margin-top:10px}
+.open:hover em{color:#007a38}
+.roles .cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px}
 .warn{font-size:13px;color:var(--mute);margin-top:auto}
 
 /* cta + footer */
@@ -174,7 +174,7 @@ nav .btn{min-height:42px;padding:0 20px;font-size:14px}
 .cta-band p{margin-top:12px;font-size:18px}
 .cta-band .mails{display:grid;gap:12px}
 footer{background:var(--ink);color:#d2d2d2;padding-block:56px 28px;font-size:14px}
-footer .g{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:28px}
+footer .g{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));gap:28px}
 footer .logo img{height:62px;width:auto;aspect-ratio:3/1;object-fit:cover;margin:-8px 0 8px -25px}
 footer h4{color:#fff;font-size:14px;margin-bottom:12px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
@@ -210,7 +210,7 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px
  .clients .w{flex-direction:column;align-items:flex-start;gap:16px}
  .clients .track{width:100%}
  .att ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}
- .pillars,.story,.rg{grid-template-columns:minmax(0,1fr)}
+ .pillars,.story{grid-template-columns:minmax(0,1fr)}
  .pillars .pil:last-child{grid-column:auto}
  .pillars .pil:last-child .ph{aspect-ratio:4/3.6}
  .story-card{grid-template-columns:64px minmax(0,1fr);padding:18px}
@@ -347,16 +347,13 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px
 </section>
 
 <section class="w sec" id="careers">
- <div class="head"><div><h2>Work with us.</h2></div><p>Roles across every Atraski vertical. Teams in Delhi NCR, Kolkata and Mumbai.</p></div>
+ <div class="head"><div><h2>Work with us.</h2></div><p>Our open roles are posted on LinkedIn. Teams in Delhi NCR, Kolkata and Mumbai.</p></div>
  <div class="careers">
   <div class="office"><img src="img/offices.jpg" alt="Atraski office with the Build Something wall"><div class="in"><h3>Three offices, one team.</h3><p>Strategists, designers, marketers, planners and creators, built for creativity, collaboration and bold thinking.</p><div class="cities"><span>Delhi NCR</span><span>Kolkata</span><span>Mumbai</span></div></div></div>
   <div class="roles">
-   <h3>Currently hiring</h3>
-   <div class="rg">
-    <div><h4>Marketing &amp; strategy</h4><ul><li>Social Media Manager</li><li>Brand Strategist</li><li>Influencer Marketing Executive</li><li>Performance Marketing Associate</li></ul></div>
-    <div><h4>Events &amp; operations</h4><ul><li>Event Producer</li><li>Client Servicing Lead</li><li>Ground Activation Manager</li></ul></div>
-   </div>
-   <div><a class="btn d" href="mailto:communications@atraski.com">Apply: communications@atraski.com</a></div>
+   <h3>Open position</h3>
+   <a class="open" href="https://www.linkedin.com/jobs/view/4497776714/"><b>Operations Executive</b><span>AT BUZZ, South Delhi. Full-time, on-site.</span><em>Apply on LinkedIn ↗</em></a>
+   <div class="cta"><a class="btn d" href="careers/">See the role</a><a class="link" href="https://www.linkedin.com/company/at-buzz/jobs/">All jobs on LinkedIn ↗</a></div>
    <p class="warn"><b>Beware of job scams.</b> We never charge or accept any amount or security deposit from job seekers.</p>
   </div>
  </div>
@@ -375,7 +372,8 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px
   <div><a class="logo" href="#top"><img src="img/logo-atraski.png" alt="ATRASKI"></a><p>An India-based creative house. AT BUZZ, Atraski Studios, Atraski Fashion, Atraski Events and ATT help brands grow through storytelling, execution and technology.</p></div>
   <div><h4>Our brands</h4><ul><li><a href="https://atbuzz.in/">AT BUZZ</a></li><li><a href="https://www.instagram.com/atraskistudios/">Atraski Studios</a></li><li><a href="https://atraskifashion.com/">Atraski Fashion</a></li><li><a href="https://atraskievents.com/">Atraski Events</a></li><li><a href="https://attstack.com/">ATT</a></li></ul></div>
   <div><h4>Contact</h4><ul><li><a href="mailto:communications@atraski.com">communications@atraski.com</a></li><li><a href="https://www.instagram.com/atbuzzofficial/">Instagram</a></li></ul></div>
-  <div><h4>Company</h4><ul><li><a href="#story">Our story</a></li><li><a href="#careers">Careers</a></li><li><a href="https://atraski.com/privacy-policy">Privacy policy</a></li><li><a href="https://atraski.com/terms-of-service">Terms of service</a></li></ul></div>
+  <div><h4>Company</h4><ul><li><a href="#story">Our story</a></li><li><a href="#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/atraskiofficial/">LinkedIn</a></li></ul></div>
+  <div><h4>Policies</h4><ul><li><a href="privacy-policy/">Privacy policy</a></li><li><a href="terms-of-service/">Terms of service</a></li><li><a href="refund-policy/">Refunds and cancellation</a></li><li><a href="payment-policy/">Payment policy</a></li><li><a href="cookie-policy/">Cookie policy</a></li></ul></div>
  </div>
  <div class="legal"><span>© 2026 Atraski. All rights reserved.</span><span>Also from Atraski: <a href="https://atstay.in/">AT STAY</a></span></div>
 </div></footer>

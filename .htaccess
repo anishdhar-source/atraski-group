@@ -1,0 +1,5 @@
+# Old atraski.com addresses that have moved
+RedirectMatch 302 ^/careers/job/.+$ /careers/
+RedirectMatch 302 ^/about/?$ /#story
+RedirectMatch 302 ^/business/?$ /#services
+Options -Indexes
