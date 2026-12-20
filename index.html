@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atraski | Marketing and communications group</title>
 <meta name="description" content="Atraski is a marketing and communications group led by AT BUZZ, with specialist teams in production, fashion, events and technology.">
-<meta name="robots" content="noindex">
 <meta name="claude:search" content="A corporate homepage for the Atraski creative house in its brand colours (green, pink, gold trim, ATT in blue): a cream hero with the 'We blend' signature and real campaign photos, a client logo band, AT BUZZ as the flagship with Atraski Studios, Atraski Fashion and Atraski Events as its pillars, ATT as the tech arm, a photo timeline, news, careers and a green contact band.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
@@ -161,9 +160,11 @@ nav .btn{min-height:42px;padding:0 20px;font-size:14px}
 .cities span{background:#fff;color:var(--ink);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700}
 .roles{background:#f6f6f4;border-radius:4px;padding:clamp(26px,3vw,38px);display:flex;flex-direction:column;gap:20px}
 .roles h3{font-size:24px}
-.open{background:#fff;border-radius:4px;padding:22px 24px;display:grid;gap:4px;text-decoration:none}
-.open b{font-size:20px}.open span{color:var(--mute);font-size:15px}.open em{font-style:normal;font-weight:700;font-size:15px;margin-top:10px}
+.jobs{display:grid;gap:8px}
+.open{background:#fff;border-radius:4px;padding:14px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:center;text-decoration:none}
+.open b{font-size:18px}.open span{color:var(--mute);font-size:15px}.open em{font-style:normal;font-weight:700;font-size:15px;grid-column:2;grid-row:1/3}
 .open:hover em{color:#007a38}
+.roles .cv{font-size:17px}.roles .cv a{font-weight:700}
 .roles .cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px}
 .warn{font-size:13px;color:var(--mute);margin-top:auto}
 
@@ -347,13 +348,19 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px
 </section>
 
 <section class="w sec" id="careers">
- <div class="head"><div><h2>Work with us.</h2></div><p>Our open roles are posted on LinkedIn. Teams in Delhi NCR, Kolkata and Mumbai.</p></div>
+ <div class="head"><div><h2>Work with us.</h2></div><p>Each company posts its open roles on LinkedIn. Teams in Delhi NCR, Kolkata and Mumbai.</p></div>
  <div class="careers">
   <div class="office"><img src="img/offices.jpg" alt="Atraski office with the Build Something wall"><div class="in"><h3>Three offices, one team.</h3><p>Strategists, designers, marketers, planners and creators, built for creativity, collaboration and bold thinking.</p><div class="cities"><span>Delhi NCR</span><span>Kolkata</span><span>Mumbai</span></div></div></div>
   <div class="roles">
-   <h3>Open position</h3>
-   <a class="open" href="https://www.linkedin.com/jobs/view/4497776714/"><b>Operations Executive</b><span>AT BUZZ, South Delhi. Full-time, on-site.</span><em>Apply on LinkedIn ↗</em></a>
-   <div class="cta"><a class="btn d" href="careers/">See the role</a><a class="link" href="https://www.linkedin.com/company/at-buzz/jobs/">All jobs on LinkedIn ↗</a></div>
+   <h3>Open positions</h3>
+   <div class="jobs">
+    <a class="open" href="https://www.linkedin.com/company/at-buzz/jobs/"><b>AT BUZZ</b><span>Digital marketing</span><em>See jobs ↗</em></a>
+    <a class="open" href="https://www.linkedin.com/company/atraski-studios/jobs/"><b>Atraski Studios</b><span>Films, shoots and content</span><em>See jobs ↗</em></a>
+    <a class="open" href="https://www.linkedin.com/company/atraskifashion/jobs/"><b>Atraski Fashion</b><span>Models, styling and shows</span><em>See jobs ↗</em></a>
+    <a class="open" href="https://www.linkedin.com/company/atraski-events/jobs/"><b>Atraski Events</b><span>Stages, conclaves, exhibitions</span><em>See jobs ↗</em></a>
+    <a class="open" href="https://www.linkedin.com/company/atraskiofficial/jobs/"><b>Atraski India</b><span>Group roles</span><em>See jobs ↗</em></a>
+   </div>
+   <p class="cv">Want to apply? Send your CV to <a href="mailto:hr@atraski.com?subject=Job%20application">hr@atraski.com</a>.</p>
    <p class="warn"><b>Beware of job scams.</b> We never charge or accept any amount or security deposit from job seekers.</p>
   </div>
  </div>
